@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# C++ / CMake
+build/
+cmake-build-debug/
+*.so
+*.o
+*.dylib
+*.dll
+*.exe
+
+# Node / Frontend
+node_modules/
+dist/
+.DS_Store
+
+# Docker
+.docker/
+
+# IDE settings (optional)
+.vscode/
+.idea/
